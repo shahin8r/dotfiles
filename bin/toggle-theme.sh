@@ -51,7 +51,7 @@ fi
 
 if command -v hyprctl >/dev/null 2>&1; then
   if ! pgrep -x hyprpaper >/dev/null 2>&1; then
-    hyprctl dispatch exec hyprpaper >/dev/null 2>&1 || true
+    hyprctl dispatch 'hl.dsp.exec_cmd("hyprpaper")' >/dev/null 2>&1 || true
     if ! pgrep -x hyprpaper >/dev/null 2>&1; then
       hyprpaper >/dev/null 2>&1 &
     fi
