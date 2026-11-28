@@ -162,6 +162,8 @@ ln -sfn "$HOME/.dotfiles/hypr" "$HOME/.config/hypr"
 ln -sfn "$HOME/.dotfiles/waybar" "$HOME/.config/waybar"
 ln -sfn "$HOME/.dotfiles/swaync" "$HOME/.config/swaync"
 ln -sfn "$HOME/.dotfiles/swayosd" "$HOME/.config/swayosd"
+# The root-run input backend reads the system config, not the user's config.
+sudo install -Dm644 "$HOME/.dotfiles/swayosd/backend.toml" /etc/xdg/swayosd/backend.toml
 ln -sfn "$HOME/.dotfiles/walker" "$HOME/.config/walker"
 ln -sfn "$HOME/.dotfiles/btop" "$HOME/.config/btop"
 
